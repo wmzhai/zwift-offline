@@ -5,3 +5,6 @@ __pycache__/
 build/
 dist/
 logs/
+.venv
+.DS_Store
+strava_token.txt
